@@ -15,7 +15,7 @@ En aquest projecte s'utilitzaran les següents tecnologies per mostrar el seu ú
 
 *  [UART](https://es.wikipedia.org/wiki/Universal_Asynchronous_Receiver-Transmitter)
 
-*  [MicroPthon](https://micropython.org/)
+*  [MicroPython](https://micropython.org/)
 
 ***
 _**Castellano:**_ 
@@ -32,7 +32,7 @@ En este proyecto se utilizaran las siguientes tecnologías para mostrar su uso:
 
 *  [UART](https://es.wikipedia.org/wiki/Universal_Asynchronous_Receiver-Transmitter)
 
-*  [MicroPthon](https://micropython.org/)
+*  [MicroPython](https://micropython.org/)
 
 ***
 
@@ -52,7 +52,7 @@ In this project the following technologies will be used to show their use:
 
 *  [UART](https://es.wikipedia.org/wiki/Universal_Asynchronous_Receiver-Transmitter)
 
-*  [MicroPthon](https://micropython.org/)
+*  [MicroPython](https://micropython.org/)
 
 ***
 
