@@ -15,8 +15,9 @@ En aquest projecte s'utilitzaran les següents tecnologies per mostrar el seu ú
 
 *  [UART](https://es.wikipedia.org/wiki/Universal_Asynchronous_Receiver-Transmitter)
 
-***
+*  [MicroPthon](https://micropython.org/)
 
+***
 _**Castellano:**_ 
 En este proyecto utilizaremos un Cricuit Playground Bluefruit para controlar un videojuego hecho en THREE.JS, la comunicación entre la placa Adafruit y el juego se hara mediante UART donde un servidor recogera las medidas i las enviara a un frontend mediante WebSockets que permitira mover el vehiculo, el objetivo del juego es esquivar el resto de vehiculos y llegar lo mas lejos que puedas.
 
@@ -30,6 +31,8 @@ En este proyecto se utilizaran las siguientes tecnologías para mostrar su uso:
 *  [Mu-Editor](https://codewith.mu/en/)
 
 *  [UART](https://es.wikipedia.org/wiki/Universal_Asynchronous_Receiver-Transmitter)
+
+*  [MicroPthon](https://micropython.org/)
 
 ***
 
@@ -48,6 +51,8 @@ In this project the following technologies will be used to show their use:
 *  [Mu-Editor](https://codewith.mu/en/)
 
 *  [UART](https://es.wikipedia.org/wiki/Universal_Asynchronous_Receiver-Transmitter)
+
+*  [MicroPthon](https://micropython.org/)
 
 ***
 
