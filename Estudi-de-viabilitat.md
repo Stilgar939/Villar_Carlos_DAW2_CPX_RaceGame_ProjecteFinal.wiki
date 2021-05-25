@@ -6,16 +6,16 @@ A continuació donaré una explicació sobre les tecnologies emprades en aquest 
 
 * **Adafruit Circuit Playground Bluefruit:** Una placa de la marca adafruit que te molts components incorporats, dintre de la seva pàgina web podem observar un munt de exemples i la capacitat que te aquesta placa es molt gran. Com a components té un accelerometre, que per aquest projecte es la part principal i la que més utilitzarem, també te sensor de temperatura, bluetooth, sensor de llum, altaveus, microfon, botons, un switch i leds neopixel,
 
-* **THREE.JS:**
+* **THREE.JS:** Three.js és una biblioteca lleugera escrita en JavaScript per crear i mostrar gràfics animats per ordinador en 3D en un navegador web i pot ser utilitzada en conjunció amb l'element canvas d'HTML5, SVG o WebGL. El codi font està allotjat en un repositori en GitHub. S'ha popularitzat com una de les més importants per a la creació de les animacions en WebGL. Biblioteques d'alt nivell com ara Three.js o GlgE, SceneJS, PhiloGL o altres, permeten a l'autor, crear complexes animacions en 3D, a punt per ser mostrades al navegador. Sense l'esforç que es requeriria, per al cas d'una aplicació independent o tradicional, amb l'ús de connectors.
 
 
-* **WebSockets:**
+* **WebSockets:** WebSocket és una tecnologia que proporciona un canal de comunicació bidireccional i full-duplex sobre un únic socket TCP. Està dissenyada per ser utilitzada en navegadors i servidors web, però pot utilitzar-se per qualsevol aplicació client/servidor. L'API de WebSocket s'està normalitzant pel W3C, i el protocol WebSocket, a la vegada, s'està normalitzant per l'IETF. Normalment, per temes de seguretat, els administradors de xarxes bloquegen les connexions als ports diferents del port 80, així els WebSockets pretenen solucionar aquest problema, aportant una tecnologia que proporcioni una funcionalitat similar a la que s'obté obrint diferents connexions en diferents ports però multiplexant els diferents serveis a través d'un únic port TCP.[1][2][3] 
 
 
-* **Mu-Editor:**
+* **Mu-Editor:** Mu és un editor de codi senzill per a programadors principiants basat en una àmplia retroacció de professors i aprenents. Dit això, Mu és per a tothom que vulgui utilitzar un senzill editor "sense floritures". Mu és un editor modal amb modes per a Adafruit’s CircuitPython, la versió micro: bit de MicroPython, PyGame Zero i Python estàndard 3 (inclòs un depurador gràfic). Alguns dels modes ofereixen un REPL (ja sigui executant-se al dispositiu CircuitPython o MicroPython connectat o com a sessió iPython basada en Jupyter en mode Python3). 
 
 
-* **UART:**
+* **UART:** Un transmissor/receptor asíncron universal (generalment abreujat com UART en anglès) és un tipus de «receptor/transmissor asíncron», una peça de maquinari que tradueix dades entre formes paral·leles i serials. UARTs s'utilitzen comunament en conjunció amb altres estàndards de comunicació com EIA RS-232. Un UART és generalment un (o part d'un) circuit integrat utilitzat per a comunicacions sèrie a través del port sèrie d'un ordinador o perifèric. UARTs són ara comunament inclosos en microcontroladors.
 
 
 * **MicroPython:**
