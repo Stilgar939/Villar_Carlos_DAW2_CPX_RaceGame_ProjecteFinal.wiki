@@ -1,5 +1,3 @@
-# Sobre el projecte: 
-
 # Resum Inicial: 
 
 _**Català:**_
