@@ -9,11 +9,11 @@
  2. [Anàlisi del sistema](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema).
     1. [Definició del sistema](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#21-definici%C3%B3-del-sistema).
     2. [Definició d'interfícies d'usuari](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#22-definici%C3%B3-dinterficies-dusuari).
- 3. [Disseny del sistema](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/Disseny-del-sistema)
-    1. [Arquitectura del sistema](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Disseny-del-sistema#31-arquitectura-del-sistema).
-    2. [Revisió de casos d'ús](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Disseny-del-sistema#32-revisi%C3%B3-de-casos-d%C3%BAs).
-        1. Elecció de les llicències mes adequades
-    3. [Pèrsistencia de dades](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Disseny-del-sistema#33-persist%C3%A8ncia-de-dades)
+ 3. [Disseny del sistema](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Disseny-del-sistema)
+    1. [Definició de nivells d’arquitectura: FrontEnd i Backend](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Disseny-del-sistema#311-definici%C3%B3-de-nivells-darquitectura-frontend-i-backend).
+    2. [Revisió de casos d'ús](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Disseny-del-sistema#32-revisi%C3%B3-de-casos-d%C3%BAs).
+        1. [Requisits d’implantació](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Disseny-del-sistema#321-requisits-dimplantaci%C3%B3)
+    3. [Anàlisi paradigma estructurat](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Disseny-del-sistema#32-an%C3%A0lisi--paradigma-estructurat)
  4. [Desenvolupament](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/Desenvolupament).
     1. [Planificació de les activitats de desenvolupament i integració de sistema](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Disseny-del-sistema#31-arquitectura-del-sistema).
     2. [Documentació tècnica del programari](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Disseny-del-sistema#33-persist%C3%A8ncia-de-dades).
