@@ -8,3 +8,6 @@ L'interficie d'usuari es un frontend fet amb THREE.JS, javascript, CSS i HTML, o
 
 ![alt text](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/blob/main/WikiSrc/capturaInterface.png "Joc en funcionament")
 
+
+![alt text](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/blob/main/WikiSrc/capturaInterfaceperdut.png "Joc en funcionament")
+
