@@ -30,6 +30,6 @@ Alhora de escollir la placa, ara per ara, podem escollir també la placa d'Adafr
 
 També apart del Mu-Editor i el Micrpython es podria utilitzar arduino i programar-ho en C, o el IDE web de Adafruit i programar-ho en JavaScript.
 
-## **1.2 Estudi de la situació actual**
+## **1.3 Estudi de la situació actual**
 
 ![alt text](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/blob/main/WikiSrc/CasUs.png "CasUs")
