@@ -22,14 +22,38 @@ A continuació donaré una explicació sobre les tecnologies emprades en aquest 
 
 ***
 
-## **1.2 Estudi de la situació actual**
+## **1.2 Definició dels requisits del sistema**
+
+![alt text](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/blob/main/WikiSrc/CasUs.png "CasUs")
+
+***
+
+## **1.3 Estudi de les alternatives de solució**
 
 Alhora de escollir la placa, ara per ara, podem escollir també la placa d'Adafruit Circuit Playground Express.
 
 ![Board](https://cdn-shop.adafruit.com/970x728/3333-05.jpg)
 
+Apart de aquesta placa es podria utilitzar practicament qualsevol que tingues UART i un accelerometre, com també podria ser la MicroBit
+
+![Board](https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Fpplware.sapo.pt%2Fwp-content%2Fuploads%2F2016%2F06%2Fmicrobit_01.jpg&f=1&nofb=1)
+
 També apart del Mu-Editor i el Micrpython es podria utilitzar arduino i programar-ho en C, o el IDE web de Adafruit i programar-ho en JavaScript.
 
-## **1.3 Estudi de la situació actual**
+Com a conexions es molt important esmenar tant WebUsb, que es una tenologia nova que permeteix comunicar-te directament amb l'ordinador, aquesta tecnologia no ha esat escollida perque no hi ha suficient documentació com per poder treballar comodament amb ella pero en un futur s'intentarà implementar una solució utilitzant aquesta tecnologia i webBluetooth que permeteix conectar la placa al navegador directament amb tecnologia bluetooth
 
-![alt text](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/blob/main/WikiSrc/CasUs.png "CasUs")
+*** 
+
+## **1.4 Valoració de les alternatives**
+
+Com ja he explicat en el tema de la placa, ara com esta el projecte qualsevol placa que tingui UART i un accelerometre funcionará, tot i que en etapes futures del projecte ja només funcionaran plaques que tinguin Bluetooth.
+
+Alhora d'escollir el software és possible fer-ho tant el C, com amb Javascript i són opcions plemanent viables, si saps el que estas tocant el millor seria fer-ho amb C per que es lleuger i rapid.
+
+***
+
+## **1.5 Selecció de la solució**
+
+La solució seleccinada es la CPB(Circuit playground Bluetooth) per que com he esmenat avanç al futur del projecte sera necessari una placa amb Bluetooth i que permeti utilitzar WebUsb, per tant la CPB ha estat escollida, com a software de desenvolupament el que ha estat escollit es Micropython, tot i que C podria ser una millor opció, la biblioteca propia de la placa fa el seu control extremadament fàcil i permet comodament fer-la funcionar i arribar al resultat desitjat.
+
+
