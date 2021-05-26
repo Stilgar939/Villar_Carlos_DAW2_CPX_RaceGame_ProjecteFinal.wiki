@@ -8,8 +8,14 @@ Al meu projecte te tant FrontEnd com backend tot i que la part principal del pro
 
 ***
 
-## 3.2.  Revisió de casos d’ús
+## 3.2. Revisió de casos d’ús
 
 ### 3.2.1. Requisits d’implantació
 
 Els requisits per l'implantació són un servidor per allotjar el frontEnd, que pot ser gratuït o de pagament(el propi Github te un sistema per possar un frontEnd de manera gratuita), un servidor per allotjar el backend, i la placa Adafruit Circuit Playground Bluefruit
+
+***
+
+## 3.2. Anàlisi  paradigma estructurat
+
+![alt text](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/blob/main/WikiSrc/diagramaInteraccio.png "esquema")
