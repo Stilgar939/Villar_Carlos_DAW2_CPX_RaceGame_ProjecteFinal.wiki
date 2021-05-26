@@ -6,10 +6,9 @@
     1. [Estudi de les alternatives a la solució](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Estudi-de-viabilitat#13-estudi-de-les-alternatives-de-soluci%C3%B3).
     1. [Valoració de les alternatives](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Estudi-de-viabilitat#14-valoraci%C3%B3-de-les-alternatives). 
     1. [Selecció de la solució](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Estudi-de-viabilitat#15-selecci%C3%B3-de-la-soluci%C3%B3).
- 2. [Anàlisi del sistema](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema).
-    1. [Definició del sistema](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#21-definici%C3%B3-del-sistema).
-    2. [Definició d'interfícies d'usuari](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#23-definici%C3%B3-dinterficies-dusuari).
-    3. [Especificació del pla de proves](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#24-especificaci%C3%B3-del-pla-de-proves).
+ 2. [Anàlisi del sistema](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema).
+    1. [Definició del sistema](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#21-definici%C3%B3-del-sistema).
+    2. [Definició d'interfícies d'usuari](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#22-definici%C3%B3-dinterficies-dusuari).
  3. [Disseny del sistema](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/Disseny-del-sistema)
     1. [Arquitectura del sistema](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Disseny-del-sistema#31-arquitectura-del-sistema).
     2. [Revisió de casos d'ús](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Disseny-del-sistema#32-revisi%C3%B3-de-casos-d%C3%BAs).
