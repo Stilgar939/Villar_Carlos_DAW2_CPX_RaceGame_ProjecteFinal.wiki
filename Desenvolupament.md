@@ -12,3 +12,4 @@ El programari per fer-ho funcionar has de connectar la placa via USB, un cop fet
 
 Ara deixare un video de demostració de com jugar al joc a mode de videotutorial
 
+[![Carregar Codi a la Placa IOT02](http://img.youtube.com/vi/BovCROTpObg/0.jpg)](https://www.youtube.com/watch?v=BovCROTpObg)
