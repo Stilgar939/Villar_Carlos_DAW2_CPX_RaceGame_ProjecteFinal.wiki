@@ -20,7 +20,8 @@
     3. [Documentació tècnica del programari](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Desenvolupament#43-documentaci%C3%B3-t%C3%A8cnica-del-programari).
        
 5. [Implantació](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Implantaci%C3%B3).
-
+    1. [Nivell de serveis](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Implantaci%C3%B3#51-nivell-de-serveis).
+    2. [Aceptació del sistema](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Implantaci%C3%B3#52-aceptaci%C3%B3-del-sistema). 
  6. [Manteniment i versions futures](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Manteniment-i-versions-futures).
 
 * [Bibliografia](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Bibliografia)
