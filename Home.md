@@ -1,12 +1,11 @@
 * [Resum Inicial](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Resum-Inicial-del-projecte)
 * [Pressupost](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Pressupost)
- 1. [Estudi de viabilitat](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat).
-    1. [Establiment de l'abast del sistema](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat#11-establiment-de-labast-del-sistema).
-    1. [Estudi de la situació actual](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat#12-estudi-de-la-situaci%C3%B3-actual).
-    1. [Definició del requisits del sistema](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat#13-definici%C3%B3-dels-requisits-del-sistema).
-    1. [Estudi de les alternatives a la solució](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat#14-estudi-de-les-alternatives-a-la-soluci%C3%B3).
-    1. [Valoració de les alternatives](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat#15-valoraci%C3%B3-de-les-alternatives). 
-    1. [Selecció de la solució](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Estudi-de-viabilitat#16-selecci%C3%B3-de-la-soluci%C3%B3).
+ 1. [Estudi de viabilitat](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Estudi-de-viabilitat).
+    1. [Establiment de l'abast del sistema](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Estudi-de-viabilitat#11-establiment-de-labast-del-sistema).
+    1. [Definició del requisits del sistema](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Estudi-de-viabilitat#12-definici%C3%B3-dels-requisits-del-sistema).
+    1. [Estudi de les alternatives a la solució](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Estudi-de-viabilitat#13-estudi-de-les-alternatives-de-soluci%C3%B3).
+    1. [Valoració de les alternatives](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Estudi-de-viabilitat#14-valoraci%C3%B3-de-les-alternatives). 
+    1. [Selecció de la solució](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Estudi-de-viabilitat#15-selecci%C3%B3-de-la-soluci%C3%B3).
  2. [Anàlisi del sistema](https://github.com/Stilgar939/Villar_Carlos_DAM2_IoT2_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema).
     1. [Definició del sistema](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#21-definici%C3%B3-del-sistema).
     2. [Definició d'interfícies d'usuari](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/An%C3%A0lisi-del-sistema#23-definici%C3%B3-dinterficies-dusuari).
