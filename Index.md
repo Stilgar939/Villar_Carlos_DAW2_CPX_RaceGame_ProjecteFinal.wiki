@@ -17,7 +17,7 @@
  4. [Desenvolupament](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Desenvolupament).
     1. [Planificació de les activitats de desenvolupament i integració de sistema](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Desenvolupament#41-planificaci%C3%B3-de-les-activitats-de-desenvolupament-i-integraci%C3%B3-de-sistema).
     2. [Desenvolupament](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Desenvolupament#42-desenvolupament). 
-    3. [Documentació tècnica del programari](https://github.com/Stilgar939/IoT2_ProjecteFinal/wiki/Disseny-del-sistema#33-persist%C3%A8ncia-de-dades).
+    3. [Documentació tècnica del programari](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Desenvolupament#43-documentaci%C3%B3-t%C3%A8cnica-del-programari).
        
 5. [Implantació](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/wiki/Implantaci%C3%B3).
 
