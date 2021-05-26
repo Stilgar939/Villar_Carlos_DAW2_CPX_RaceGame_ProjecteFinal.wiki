@@ -19,3 +19,17 @@ A continuació donaré una explicació sobre les tecnologies emprades en aquest 
 
 
 * **MicroPython:** MicroPython és una implementació de el llenguatge de programació Python 3, escrita en C, optimitzada per a poder executar-se en un microcontrolador. MicroPython és un compilador complet de l'llenguatge Python i un motor i intèrpret en temps d'execució, que funciona al maquinari de l'microcontrolador. A l'usuari se li presenta una línia d'ordres interactiva (el REPL) que suporta l'execució immediata d'ordres. S'inclou una selecció de biblioteques fonamentals de Python: MicroPython inclou mòduls que permeten el programador l'accés a l'maquinari en baix nivell.
+
+***
+
+## **1.2 Estudi de la situació actual**
+
+Alhora de escollir la placa, ara per ara, podem escollir també la placa d'Adafruit Circuit Playground Express.
+
+![Board](https://cdn-shop.adafruit.com/970x728/3333-05.jpg)
+
+També apart del Mu-Editor i el Micrpython es podria utilitzar arduino i programar-ho en C, o el IDE web de Adafruit i programar-ho en JavaScript.
+
+## **1.2 Estudi de la situació actual**
+
+![alt text](https://github.com/Stilgar939/Villar_Carlos_DAW2_CPX_RaceGame_ProjecteFinal/blob/main/WikiSrc/CasUs.png "CasUs")
