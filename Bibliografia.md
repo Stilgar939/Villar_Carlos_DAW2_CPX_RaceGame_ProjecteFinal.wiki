@@ -17,3 +17,7 @@
 * [Wikipedia](https://en.wikipedia.org/wiki/Main_Page) 
 
 * [StackOverFlow](https://stackoverflow.com/)
+
+* [TinyUSB](https://github.com/adafruit/Adafruit_TinyUSB_Arduino)
+
+* [WebUSB](https://web.dev/usb/)
