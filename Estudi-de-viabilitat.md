@@ -50,6 +50,8 @@ Com ja he explicat en el tema de la placa, ara com esta el projecte qualsevol pl
 
 Alhora d'escollir el software és possible fer-ho tant el C, com amb Javascript i són opcions plemanent viables, si saps el que estas tocant el millor seria fer-ho amb C per que es lleuger i rapid.
 
+Com alternativa també existeix WebUSB que seria l'ideal a possar en un futur, permet conectar directament la placa amb un navegador sense cap pas intermig, tot i que la tecnologia no esta gaire avançada i per això no s'ha utilitzat en aquest projecte.
+
 ***
 
 ## **1.5 Selecció de la solució**
